@@ -13,6 +13,6 @@ This is the wiki for the streetcarts repository. The wiki includes docs for the 
      |_   FOOD! | |    \
       (o)(o)------(o)--'  The StreetCarts API Project
    ```
-1. [Getting started](https://github.com/apigee/streetcarts/wiki/Getting-Started)
-2. [Deploying and running](https://github.com/apigee/streetcarts/wiki/Deploying-and-Running)
-3. [Troubleshooting](https://github.com/apigee/streetcarts/wiki/Troubleshooting)
+1. [Getting started](https://github.com/campbebc/BaaSpetstore/wiki/Getting-Started)
+2. [Deploying and running](https://github.com/campbebc/BaaSpetstore/wiki/Deploying-and-Running)
+3. [Troubleshooting](https://github.com/campbebc/BaaSpetstore/wiki/Troubleshooting)
