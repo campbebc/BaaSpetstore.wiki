@@ -18,4 +18,4 @@ To get started with StreetCarts, you'll need to do some preliminary setup steps:
 
 4. **Deploy and run StreetCarts.**
 
-  Go to the [Deploying and running StreetCarts](https://github.com/apigee/streetcarts/wiki/Deploying-and-Running) page. 
+  Go to the [Deploying and running StreetCarts](https://github.com/campbebc/BaaSpetstore/wiki/Deploying-and-Running) page. 
