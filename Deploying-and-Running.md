@@ -223,7 +223,7 @@ After you've configured Edge and API BaaS as described above, you can try out th
 <a name="seed" />
 ## Seeding the data store with a batch script
 
-You can use the included Node.js scripts to add several pets and collars to the data store in a batch. The script uses the StreetCarts API to add the data.
+You can use the included Node.js scripts to add several pets and collars to the data store in a batch. The script uses the Petstore API to add the data.
 
 > The data in `combined-seed-data.json` includes all the pet and collar data for convenience (associating collars with the correct pet). To import data one pet or collar at a time, copy data from the JSON seed files named for the type of entity they contain (such as items.json).
 
