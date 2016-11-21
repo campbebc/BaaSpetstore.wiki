@@ -63,23 +63,23 @@ You can use the Edge management API and API BaaS admin console to make the confi
 
  | Vault Name | Scope | Entry | Value |
  | --- | --- | --- | --- | --- |
- | streetcarts | environment | datastore-client-id | \<API BaaS client ID> |
+ | petstore | environment | datastore-client-id | \<API BaaS client ID> |
  |  |  | datastore-client-secret | \<API BaaS client secret> |
  |  |  | datastore-client-token | None. |
  
- For example, to create a vault called "streetcarts" in the test environment of myorg, you could use the following endpoint and JSON body:
+ For example, to create a vault called "petstore" in the test environment of myorg, you could use the following endpoint and JSON body:
  
  Endpoint: `POST https://api.enterprise.apigee.com/v1/organizations/myorg/environments/test/vaults`
  
  
- Body: `{"name":"streetcarts"}`
+ Body: `{"name":"petstore"}`
 
 <a name="configure_baas_manual" />
 ### Manually configuring API BaaS in the admin console
 
 1. Open the API BaaS admin console to the organization and application you'll use with StreetCarts.
-2. Under **Data**, create three new collections: `foodcarts`, `menus`, and `items`. Don't add entities to the collections.
-3. Under **Users**, to the Default and Guest roles that come with a new application, add a role with the title `Foodcart Owners` and role name `owners`.
+2. Under **Data**, create two new collections: `pets` and `collars`. Don't add entities to the collections.
+3. Under **Users**, to the Default and Guest roles that come with a new application, add a role with the title `Pet Owners` and role name `owners`.
 4. Make permissions settings for the three roles as described in the following table:
 
  | Role | Path | GET | POST | PUT | DELETE |
@@ -103,5 +103,5 @@ You can use the Edge management API and API BaaS admin console to make the confi
  | Foodcart Owners | /foodcarts | no | yes | no | no |
  |  | /foodcarts/* | no | yes | no | no |
 
-5. Add a new user group with the title `Foodcart Owners` and path `/owners`.
-6. Under Roles & Permissions, assign the `Foodcart Owners` role you created to the `Foodcart Owners` group.
+5. Add a new user group with the title `Pet Owners` and path `/owners`.
+6. Under Roles & Permissions, assign the `Pet Owners` role you created to the `Pet Owners` group.
